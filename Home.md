@@ -1,9 +1,9 @@
 このWikiは[第121回日本解剖学会総会全国学術集会](http://www.procomu.jp/anat121/)のシンポジウムS24「硬組織形成における細胞間相互作用を考える」 (2016年3月30日(水) D会場 14:30-16:20) で、私が発表する「DIYバイオインフォマティクス～細胞間シグナル比較を例として～」の補助資料になります。
 
 福島 敦史
-Atsushi Fukushima
+
 --
-以下の手順で遺伝子共発現解析を行いました。
+以下の手順で遺伝子共発現解析を行いました (Rスクリプト「anat121.R」以下の無いようになっています)。[R](https://cran.r-project.org/)や[Bioconductor](https://www.bioconductor.org/)、[Cytoscape](http://www.cytoscape.org/)などをインストールして実行できます。
 
 
 (1) キーワード「osteoblast」および「GPL1261」(←Affymetrixのアレイ)でデー タを収集
